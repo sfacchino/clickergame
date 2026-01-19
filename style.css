@@ -1,0 +1,15 @@
+p {
+    border: solid 1px black;
+    padding: 12px;
+    width: max-content;
+}
+.grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
